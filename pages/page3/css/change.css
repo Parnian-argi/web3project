@@ -1,0 +1,96 @@
+/***********************  
+========================
+   CHANGE PASSWORD CSS
+========================
+************************/
+
+@font-face {
+    font-family: 'kamran';
+    src: url('fonts/BKamran.woff2') format('woff2'),
+        url('fonts/BKamran.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+*{
+    padding: 0;
+    margin: 0;
+    border: 0;
+    outline: 0;
+}
+
+body {
+  font-family: sans-serif;
+  background-color: rgb(205, 193, 255);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  background-color: rgb(191, 236, 255);
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  width: 300px;
+  text-align: center;
+  font-family: kamran;
+  font-size: calc(16px + 0.5vw);
+  border: 2px dashed white;
+}
+
+input {
+  display: block;
+  width: 90%;
+  padding: 10px;
+  margin-top: 10px;
+  border-radius: 5px;
+  border: 1px solid rgb(0, 0, 0);
+  font-family: kamran;
+  font-size: calc(16px + 0.5vw);
+
+}
+
+button {
+  margin-top: 15px;
+  padding: 10px;
+  width: 50%;
+  background-color: rgb(255, 204, 234);
+  color: black;
+  border-radius: 8px;
+  box-shadow: 3px 2px 2px rgb(243, 121, 192);
+  font-family: kamran;
+  font-size: calc(16px + 0.5vw);
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: rgb(255, 255, 255);
+}
+
+#message {
+  margin-top: 10px;
+  color: red;
+}
+
+.button{
+    border: 2px solid rgb(255, 204, 234);
+    background-color: rgba(255, 204, 234, 0.7);
+    border-radius: 32px;
+    text-align: center;
+    font-family: kamran;
+    font-size: calc(12px + 0.5vw);
+    padding: 4px 16px;
+    margin-top: 64px;
+    transition: all 500ms ease 0s;
+}
+
+.button:hover{
+    box-shadow: 5px 2px 8px rgb(229, 131, 188);
+    transform: scale(1.05);
+    color: white;
+}

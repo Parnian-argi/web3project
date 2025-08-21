@@ -1,0 +1,102 @@
+
+<!-- صفحه ثبت نام کاربر -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>signUp page</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="css/signUp.css">
+</head>
+<body>
+    <div class="stepper">
+        <div class="stepper-header">
+            <div class="step active" data-step="1">اطلاعات شخصی</div>
+            <div class="step" data-step="2">اطلاعات تماس</div>
+            <div class="step" data-step="3">رمز عبور</div> <!-- مرحله جدید -->
+            <div class="step" data-step="4">تایید نهایی</div>
+        </div>
+    
+        <div class="stepper-body">
+            <form id="registrationForm">
+            <!-- Step 1 -->
+            <div class="step-content active" data-step="1">
+                <p>نام کامل<span>*</span></p><input type="text" name="fullname" placeholder="نام کامل" required>
+                <p>کد ملی<span>*</span></p><input type="text" name="national_id" placeholder="کد ملی" required>
+                <p>تاریخ تولد<span>*</span></p><input type="date" name="birthdate"  min="1924-01-01" placeholder="birthdate" required>
+                <p>شهر محل سکونت</p><select id="cn" name="country">
+                    <option>تهران</option>
+                    <option>مشهد</option>
+                    <option>تبریز</option>
+                    <option>اصفهان</option>
+                    <option>کرج</option>
+                    <option>قزوین</option>
+                    <option>آمل</option>
+                    <option>لاهیجان</option>
+                    <option>اراک</option>
+                    <option>یزد</option>
+                    <option>کرمان</option>
+                    <option>خرم آباد</option>
+                    <option>اهواز</option>
+                    <option>چابهار</option>
+                    <option>گرگان</option>
+                    <option>سنندج</option>
+                    <option>کرمانشاه</option>
+                </select>
+            </div>
+        
+            <!-- Step 2 -->
+            <div class="step-content" data-step="2">
+                <p>تلفن همراه<span>*</span></p><input type="tel" name="phone" placeholder="تلفن همراه" required>
+                <p>ایمیل<span>*</span></p><input type="email" name="email" placeholder="ایمیل" required>
+            </div>
+        
+            <!-- Step 3 (مرحله جدید رمز عبور) -->
+            <div class="step-content" data-step="3">
+                <div class="password">
+                    <div class="input-container">
+                        <p>ایجاد رمز عبور<span>*</span></p>
+                        <input class="input-password" type="password" required>
+                        <button class="eye-icon"><i class="bi bi-eye-slash icon"></i></button>
+                    </div>
+
+                    <div class="result">
+                        <div class="password-strength">
+                            <p class="result-text"></p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="password">
+                    <p>تکرار رمز عبور<span>*</span></p>
+                    <input class="input-password" type="password" required>
+                    <button class="eye-icon"><i class="bi bi-eye-slash icon"></i></button>
+                </div>
+                <ul class="password-requirements">
+                    <li>حداقل ۸ کاراکتر</li>
+                    <li>شامل حروف بزرگ و کوچک</li>
+                    <li>شامل عدد یا نماد</li>
+                </ul>
+            </div>
+        
+            <!-- Step 4 -->
+            <div class="step-content" data-step="4">
+                <p>لطفا اطلاعات را بررسی کنید</p>
+                <div id="reviewData"></div>
+            </div>
+            </form>
+        </div>
+        
+        <div class="stepper-footer">
+            <button class="btn-prev" disabled>قبلی</button>
+            <button class="btn-next">بعدی</button>
+            <button class="btn-submit" style="display:none">ثبت نهایی</button>
+        </div>
+    </div>
+
+    <button class="return"><a href="../../index.html">بازگشت به صفحه اصلی</a></button>
+   <script src="js/signUp.js"></script>
+   <script src="js/signUp2.js"></script>
+</body>
+</html>
